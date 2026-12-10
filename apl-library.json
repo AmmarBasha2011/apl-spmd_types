@@ -3,7 +3,7 @@
  "package": "spmd_types",
  "version": "1.0.0",
  "title": "مكتبة spmd_types للغة APL",
- "description": "مكتبة spmd_types للغة APL. كلمات عربية للغة APL تلف حزمة spmd_types.",
+ "description": "نظام أنواع للحسابات الموزّعة بأسماء عربية: القواعد والتحقق.",
  "entry": "spmd_types_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
