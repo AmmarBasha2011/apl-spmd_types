@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة spmd_types للغة APL
 
 مكتبة spmd_types للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `spmd_types`.
